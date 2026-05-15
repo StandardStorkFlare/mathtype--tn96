@@ -1,4 +1,4 @@
-# 
+# ultimate MathType for PC | MathType for Windows Integration | interactive-notebooks + signal-processing offers the most advanced MathType for PC | MathType for Windows
 
 
 
